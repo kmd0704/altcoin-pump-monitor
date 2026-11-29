@@ -1,9 +1,9 @@
 {
   "alerted": {
-    "mantra": "2026-11-25T19:47:56.956244+00:00",
     "bulla-3": "2026-11-26T11:59:07.899943+00:00",
     "portal-2": "2026-11-27T22:31:31.969776+00:00",
-    "evaa-protocol": "2026-11-28T21:35:22.855929+00:00"
+    "evaa-protocol": "2026-11-28T21:35:22.855929+00:00",
+    "fight-2": "2026-11-29T20:03:09.907086+00:00"
   },
   "scheduled": [
     {
@@ -24,7 +24,7 @@
       "entry_time": "2026-11-27T13:00:00+00:00",
       "exit_time": "2026-11-29T13:00:00+00:00",
       "entry_notified": true,
-      "exit_notified": false,
+      "exit_notified": true,
       "entry_price": 0.04008448981435766,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -7
@@ -49,6 +49,31 @@
       "entry_notified": true,
       "exit_notified": false,
       "entry_price": 2.676547761538679,
+      "btc_regime_at_entry": "stale",
+      "btc_bull_score_at_entry": -7,
+      "sl_close_notified": true,
+      "sl_close_price": 6.27
+    },
+    {
+      "coin_id": "fight-2",
+      "symbol": "FIGHT",
+      "name": "FIGHT",
+      "rank": 716,
+      "market_cap": 21031178,
+      "ch24_at_pump": 244.68223,
+      "ratio_30d": 2.7052077840623725,
+      "turnover": 0.23708397000398182,
+      "vol_z": 21.000492636697647,
+      "ch24_at_pump_start": 1.5836447104525755,
+      "pump_lag_h": 3.05,
+      "rise72": 2.5496900422396256,
+      "chart_grade": "RED",
+      "pump_time": "2026-11-29T17:00:00+00:00",
+      "entry_time": "2026-11-29T19:00:00+00:00",
+      "exit_time": "2026-12-01T19:00:00+00:00",
+      "entry_notified": true,
+      "exit_notified": false,
+      "entry_price": 0.010264582617542603,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -7
     }
