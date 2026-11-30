@@ -1,6 +1,5 @@
 {
   "alerted": {
-    "mantra": "2026-11-25T22:27:17.038181+00:00",
     "bulla-3": "2026-11-26T15:03:22.793592+00:00",
     "portal-2": "2026-11-27T18:53:04.587358+00:00",
     "evaa-protocol": "2026-11-28T18:52:30.378000+00:00",
@@ -72,8 +71,11 @@
       "pump_time": "2026-11-29T17:00:00+00:00",
       "entry_time": "2026-11-29T19:00:00+00:00",
       "exit_time": "2026-12-01T19:00:00+00:00",
-      "entry_notified": false,
-      "exit_notified": false
+      "entry_notified": true,
+      "exit_notified": false,
+      "entry_price": 0.010856845595839722,
+      "btc_regime_at_entry": "stale",
+      "btc_bull_score_at_entry": -7
     }
   ]
 }
