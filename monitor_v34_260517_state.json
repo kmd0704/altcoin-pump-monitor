@@ -3,7 +3,8 @@
     "bulla-3": "2026-11-26T11:59:07.899943+00:00",
     "portal-2": "2026-11-27T22:31:31.969776+00:00",
     "evaa-protocol": "2026-11-28T21:35:22.855929+00:00",
-    "fight-2": "2026-11-29T20:03:09.907086+00:00"
+    "fight-2": "2026-11-29T20:03:09.907086+00:00",
+    "euler": "2026-11-30T11:12:41.217899+00:00"
   },
   "scheduled": [
     {
@@ -78,6 +79,29 @@
       "btc_bull_score_at_entry": -7,
       "sl_close_notified": true,
       "sl_close_price": 0.0127355
+    },
+    {
+      "coin_id": "euler",
+      "symbol": "EUL",
+      "name": "Euler",
+      "rank": 487,
+      "market_cap": 35934949,
+      "ch24_at_pump": 130.60123,
+      "ratio_30d": 1.3463140744677338,
+      "turnover": 0.33939448869903677,
+      "vol_z": 55.702569601386934,
+      "ch24_at_pump_start": 0.5961829462141788,
+      "pump_lag_h": 6.21,
+      "rise72": 1.2975425804073946,
+      "chart_grade": "RED",
+      "pump_time": "2026-11-30T05:00:00+00:00",
+      "entry_time": "2026-11-30T07:00:00+00:00",
+      "exit_time": "2026-12-02T07:00:00+00:00",
+      "entry_notified": true,
+      "exit_notified": false,
+      "entry_price": 1.487400095803956,
+      "btc_regime_at_entry": "stale",
+      "btc_bull_score_at_entry": -7
     }
   ]
 }
