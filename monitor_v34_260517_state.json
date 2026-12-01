@@ -1,35 +1,12 @@
 {
   "alerted": {
-    "bulla-3": "2026-11-26T11:59:07.899943+00:00",
     "portal-2": "2026-11-27T22:31:31.969776+00:00",
     "evaa-protocol": "2026-11-28T21:35:22.855929+00:00",
     "fight-2": "2026-11-29T20:03:09.907086+00:00",
-    "euler": "2026-11-30T11:12:41.217899+00:00"
+    "euler": "2026-11-30T11:12:41.217899+00:00",
+    "river": "2026-12-01T01:20:47.005105+00:00"
   },
   "scheduled": [
-    {
-      "coin_id": "portal-2",
-      "symbol": "PORTAL",
-      "name": "Portal",
-      "rank": 497,
-      "market_cap": 35567954,
-      "ch24_at_pump": 221.49354,
-      "ratio_30d": 2.892926495619875,
-      "turnover": 1.1497774464659023,
-      "vol_z": 65.70325718758636,
-      "ch24_at_pump_start": 0.6739296635147631,
-      "pump_lag_h": 11.53,
-      "rise72": 2.41554022161231,
-      "chart_grade": "RED",
-      "pump_time": "2026-11-27T11:00:00+00:00",
-      "entry_time": "2026-11-27T13:00:00+00:00",
-      "exit_time": "2026-11-29T13:00:00+00:00",
-      "entry_notified": true,
-      "exit_notified": true,
-      "entry_price": 0.04008448981435766,
-      "btc_regime_at_entry": "stale",
-      "btc_bull_score_at_entry": -7
-    },
     {
       "coin_id": "evaa-protocol",
       "symbol": "EVAA",
@@ -48,7 +25,7 @@
       "entry_time": "2026-11-28T18:00:00+00:00",
       "exit_time": "2026-11-30T18:00:00+00:00",
       "entry_notified": true,
-      "exit_notified": false,
+      "exit_notified": true,
       "entry_price": 2.676547761538679,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -7,
@@ -100,6 +77,29 @@
       "entry_notified": true,
       "exit_notified": false,
       "entry_price": 1.487400095803956,
+      "btc_regime_at_entry": "stale",
+      "btc_bull_score_at_entry": -7
+    },
+    {
+      "coin_id": "river",
+      "symbol": "RIVER",
+      "name": "River",
+      "rank": 441,
+      "market_cap": 41983230,
+      "ch24_at_pump": 98.06116,
+      "ratio_30d": 1.0880056778266516,
+      "turnover": 0.18601026843019056,
+      "vol_z": 11.77004830703009,
+      "ch24_at_pump_start": 0.5779013873886323,
+      "pump_lag_h": 3.35,
+      "rise72": 1.0913216114055717,
+      "chart_grade": "YELLOW",
+      "pump_time": "2026-11-30T22:00:00+00:00",
+      "entry_time": "2026-12-01T00:00:00+00:00",
+      "exit_time": "2026-12-03T00:00:00+00:00",
+      "entry_notified": true,
+      "exit_notified": false,
+      "entry_price": 1.0283913898081858,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -7
     }
