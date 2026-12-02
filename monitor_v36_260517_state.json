@@ -1,36 +1,10 @@
 {
   "alerted": {
-    "portal-2": "2026-11-27T18:53:04.587358+00:00",
     "evaa-protocol": "2026-11-28T18:52:30.378000+00:00",
     "fight-2": "2026-11-29T17:43:37.649951+00:00",
     "euler": "2026-11-30T08:00:55.314263+00:00"
   },
   "scheduled": [
-    {
-      "coin_id": "evaa-protocol",
-      "symbol": "EVAA",
-      "name": "EVAA Protocol",
-      "rank": 812,
-      "market_cap": 16900626,
-      "ch24_at_pump": 91.92719,
-      "ratio_30d": 1.7571434097301601,
-      "turnover": 2.26340129876062,
-      "vol_z": 0.9786724821598483,
-      "ch24_at_pump_start": 0.5931792431803031,
-      "pump_lag_h": 2.88,
-      "rise72": 1.0050914767252332,
-      "chart_grade": "YELLOW",
-      "pump_time": "2026-11-28T16:00:00+00:00",
-      "entry_time": "2026-11-28T18:00:00+00:00",
-      "exit_time": "2026-11-30T18:00:00+00:00",
-      "entry_notified": true,
-      "exit_notified": true,
-      "entry_price": 2.5606291834534347,
-      "btc_regime_at_entry": "stale",
-      "btc_bull_score_at_entry": -7,
-      "sl_close_notified": true,
-      "sl_close_price": 5.35
-    },
     {
       "coin_id": "fight-2",
       "symbol": "FIGHT",
@@ -49,7 +23,7 @@
       "entry_time": "2026-11-29T19:00:00+00:00",
       "exit_time": "2026-12-01T19:00:00+00:00",
       "entry_notified": true,
-      "exit_notified": false,
+      "exit_notified": true,
       "entry_price": 0.010856845595839722,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -7,
@@ -74,7 +48,7 @@
       "entry_time": "2026-11-30T07:00:00+00:00",
       "exit_time": "2026-12-02T07:00:00+00:00",
       "entry_notified": true,
-      "exit_notified": false,
+      "exit_notified": true,
       "entry_price": 1.3141627775278677,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -7
