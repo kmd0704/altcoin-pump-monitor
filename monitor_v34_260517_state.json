@@ -1,10 +1,10 @@
 {
   "alerted": {
-    "portal-2": "2026-11-27T22:31:31.969776+00:00",
     "evaa-protocol": "2026-11-28T21:35:22.855929+00:00",
     "fight-2": "2026-11-29T20:03:09.907086+00:00",
     "euler": "2026-11-30T11:12:41.217899+00:00",
-    "river": "2026-12-01T01:20:47.005105+00:00"
+    "river": "2026-12-01T01:20:47.005105+00:00",
+    "memecoin-2": "2026-12-02T15:29:39.579888+00:00"
   },
   "scheduled": [
     {
@@ -50,7 +50,7 @@
       "entry_time": "2026-11-30T07:00:00+00:00",
       "exit_time": "2026-12-02T07:00:00+00:00",
       "entry_notified": true,
-      "exit_notified": false,
+      "exit_notified": true,
       "entry_price": 1.487400095803956,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -7
@@ -75,6 +75,29 @@
       "entry_notified": true,
       "exit_notified": false,
       "entry_price": 1.0283913898081858,
+      "btc_regime_at_entry": "stale",
+      "btc_bull_score_at_entry": -7
+    },
+    {
+      "coin_id": "memecoin-2",
+      "symbol": "MEME",
+      "name": "Memecoin",
+      "rank": 451,
+      "market_cap": 42113056,
+      "ch24_at_pump": 120.10617,
+      "ratio_30d": 1.4544255700146258,
+      "turnover": 0.39166867871228633,
+      "vol_z": 44.5372656579339,
+      "ch24_at_pump_start": 0.8458287288312416,
+      "pump_lag_h": 4.49,
+      "rise72": 2.0518352868454337,
+      "chart_grade": "RED",
+      "pump_time": "2026-12-02T11:00:00+00:00",
+      "entry_time": "2026-12-02T13:00:00+00:00",
+      "exit_time": "2026-12-04T13:00:00+00:00",
+      "entry_notified": true,
+      "exit_notified": false,
+      "entry_price": 0.0006423491035998586,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -7
     }
