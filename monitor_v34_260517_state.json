@@ -1,6 +1,5 @@
 {
   "alerted": {
-    "euler": "2026-11-30T11:12:41.217899+00:00",
     "river": "2026-12-01T01:20:47.005105+00:00",
     "memecoin-2": "2026-12-02T15:29:39.579888+00:00"
   },
@@ -23,7 +22,7 @@
       "entry_time": "2026-12-02T13:00:00+00:00",
       "exit_time": "2026-12-04T13:00:00+00:00",
       "entry_notified": true,
-      "exit_notified": false,
+      "exit_notified": true,
       "entry_price": 0.0006423491035998586,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -7
