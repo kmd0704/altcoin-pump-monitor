@@ -1,28 +1,29 @@
 {
   "alerted": {
-    "memecoin-2": "2026-12-02T15:29:39.579888+00:00"
+    "memecoin-2": "2026-12-02T15:29:39.579888+00:00",
+    "nervos-network": "2026-12-05T19:07:28.984903+00:00"
   },
   "scheduled": [
     {
-      "coin_id": "memecoin-2",
-      "symbol": "MEME",
-      "name": "Memecoin",
-      "rank": 451,
-      "market_cap": 42113056,
-      "ch24_at_pump": 120.10617,
-      "ratio_30d": 1.4544255700146258,
-      "turnover": 0.39166867871228633,
-      "vol_z": 44.5372656579339,
-      "ch24_at_pump_start": 0.8458287288312416,
-      "pump_lag_h": 4.49,
-      "rise72": 2.0518352868454337,
+      "coin_id": "nervos-network",
+      "symbol": "CKB",
+      "name": "Nervos Network",
+      "rank": 237,
+      "market_cap": 86062760,
+      "ch24_at_pump": 85.23327,
+      "ratio_30d": 1.4757934447091636,
+      "turnover": 0.38201648328973015,
+      "vol_z": 8.377120150683629,
+      "ch24_at_pump_start": 0.549080373007536,
+      "pump_lag_h": 3.12,
+      "rise72": 1.4233536125821753,
       "chart_grade": "RED",
-      "pump_time": "2026-12-02T11:00:00+00:00",
-      "entry_time": "2026-12-02T13:00:00+00:00",
-      "exit_time": "2026-12-04T13:00:00+00:00",
+      "pump_time": "2026-12-05T16:00:00+00:00",
+      "entry_time": "2026-12-05T18:00:00+00:00",
+      "exit_time": "2026-12-07T18:00:00+00:00",
       "entry_notified": true,
-      "exit_notified": true,
-      "entry_price": 0.0006423491035998586,
+      "exit_notified": false,
+      "entry_price": 0.0017175169975881864,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -7
     }
