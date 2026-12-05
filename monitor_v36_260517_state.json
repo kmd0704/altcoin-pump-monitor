@@ -1,6 +1,7 @@
 {
   "alerted": {
-    "nervos-network": "2026-12-05T17:06:38.944383+00:00"
+    "nervos-network": "2026-12-05T17:06:38.944383+00:00",
+    "power-protocol": "2026-12-05T23:10:37.573056+00:00"
   },
   "scheduled": [
     {
@@ -25,6 +26,26 @@
       "entry_price": 0.001857199383457711,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -7
+    },
+    {
+      "coin_id": "power-protocol",
+      "symbol": "POWER",
+      "name": "Power Protocol",
+      "rank": 839,
+      "market_cap": 13976665,
+      "ch24_at_pump": 71.378,
+      "ratio_30d": 0.9000632663388538,
+      "turnover": 0.15440863000106755,
+      "vol_z": 4.210926631590102,
+      "ch24_at_pump_start": 0.6146950831874816,
+      "pump_lag_h": 0.18,
+      "rise72": 0.627798334946966,
+      "chart_grade": "GREEN",
+      "pump_time": "2026-12-05T23:00:00+00:00",
+      "entry_time": "2026-12-06T01:00:00+00:00",
+      "exit_time": "2026-12-08T01:00:00+00:00",
+      "entry_notified": false,
+      "exit_notified": false
     }
   ]
 }
