@@ -1,4 +1,30 @@
 {
-  "alerted": {},
-  "scheduled": []
+  "alerted": {
+    "nervos-network": "2026-12-05T17:06:38.944383+00:00"
+  },
+  "scheduled": [
+    {
+      "coin_id": "nervos-network",
+      "symbol": "CKB",
+      "name": "Nervos Network",
+      "rank": 227,
+      "market_cap": 92925762,
+      "ch24_at_pump": 95.00922,
+      "ratio_30d": 1.5892848277515206,
+      "turnover": 0.36501301757533994,
+      "vol_z": 7.803334213885278,
+      "ch24_at_pump_start": 0.549080373007536,
+      "pump_lag_h": 1.11,
+      "rise72": 1.4233536125821753,
+      "chart_grade": "RED",
+      "pump_time": "2026-12-05T16:00:00+00:00",
+      "entry_time": "2026-12-05T18:00:00+00:00",
+      "exit_time": "2026-12-07T18:00:00+00:00",
+      "entry_notified": true,
+      "exit_notified": false,
+      "entry_price": 0.001857199383457711,
+      "btc_regime_at_entry": "stale",
+      "btc_bull_score_at_entry": -7
+    }
+  ]
 }
