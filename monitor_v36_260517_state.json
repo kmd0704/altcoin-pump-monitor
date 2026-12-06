@@ -1,7 +1,8 @@
 {
   "alerted": {
     "nervos-network": "2026-12-05T17:06:38.944383+00:00",
-    "power-protocol": "2026-12-05T23:10:37.573056+00:00"
+    "power-protocol": "2026-12-05T23:10:37.573056+00:00",
+    "ava-ai": "2026-12-06T23:16:23.344438+00:00"
   },
   "scheduled": [
     {
@@ -51,6 +52,29 @@
       "btc_bull_score_at_entry": -7,
       "sl_close_notified": true,
       "sl_close_price": 0.159911
+    },
+    {
+      "coin_id": "ava-ai",
+      "symbol": "AVA",
+      "name": "Ava AI",
+      "rank": 795,
+      "market_cap": 15943735,
+      "ch24_at_pump": 205.45024,
+      "ratio_30d": 2.6039088120591654,
+      "turnover": 0.4503577176078848,
+      "vol_z": 17.151375129428153,
+      "ch24_at_pump_start": 0.5282989504845341,
+      "pump_lag_h": 19.27,
+      "rise72": 2.270072500132644,
+      "chart_grade": "RED",
+      "pump_time": "2026-12-06T04:00:00+00:00",
+      "entry_time": "2026-12-06T06:00:00+00:00",
+      "exit_time": "2026-12-08T06:00:00+00:00",
+      "entry_notified": true,
+      "exit_notified": false,
+      "entry_price": 0.0160387101389105,
+      "btc_regime_at_entry": "stale",
+      "btc_bull_score_at_entry": -7
     }
   ]
 }
