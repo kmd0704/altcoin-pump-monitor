@@ -1,7 +1,7 @@
 {
   "alerted": {
-    "memecoin-2": "2026-12-02T15:29:39.579888+00:00",
-    "nervos-network": "2026-12-05T19:07:28.984903+00:00"
+    "nervos-network": "2026-12-05T19:07:28.984903+00:00",
+    "power-protocol": "2026-12-06T18:34:40.341194+00:00"
   },
   "scheduled": [
     {
@@ -24,6 +24,29 @@
       "entry_notified": true,
       "exit_notified": false,
       "entry_price": 0.0017175169975881864,
+      "btc_regime_at_entry": "stale",
+      "btc_bull_score_at_entry": -7
+    },
+    {
+      "coin_id": "power-protocol",
+      "symbol": "POWER",
+      "name": "Power Protocol",
+      "rank": 421,
+      "market_cap": 40506752,
+      "ch24_at_pump": 251.62554,
+      "ratio_30d": 2.824636612249049,
+      "turnover": 0.27769725004186163,
+      "vol_z": 26.097271220493834,
+      "ch24_at_pump_start": 0.6146950831874816,
+      "pump_lag_h": 19.58,
+      "rise72": 3.7676559544521915,
+      "chart_grade": "RED",
+      "pump_time": "2026-12-05T23:00:00+00:00",
+      "entry_time": "2026-12-06T01:00:00+00:00",
+      "exit_time": "2026-12-08T01:00:00+00:00",
+      "entry_notified": true,
+      "exit_notified": false,
+      "entry_price": 0.1954790110450662,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -7
     }
