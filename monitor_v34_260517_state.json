@@ -1,7 +1,8 @@
 {
   "alerted": {
     "nervos-network": "2026-12-05T19:07:28.984903+00:00",
-    "power-protocol": "2026-12-06T18:34:40.341194+00:00"
+    "power-protocol": "2026-12-06T18:34:40.341194+00:00",
+    "zetachain": "2026-12-08T10:09:58.104476+00:00"
   },
   "scheduled": [
     {
@@ -45,10 +46,33 @@
       "entry_time": "2026-12-06T01:00:00+00:00",
       "exit_time": "2026-12-08T01:00:00+00:00",
       "entry_notified": true,
-      "exit_notified": false,
+      "exit_notified": true,
       "entry_price": 0.1954790110450662,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -7
+    },
+    {
+      "coin_id": "zetachain",
+      "symbol": "ZETA",
+      "name": "ZetaChain",
+      "rank": 167,
+      "market_cap": 155714185,
+      "ch24_at_pump": 130.35741,
+      "ratio_30d": 2.519086812002265,
+      "turnover": 0.26353600754685264,
+      "vol_z": 76.86311189046451,
+      "ch24_at_pump_start": 0.5211389317703989,
+      "pump_lag_h": 6.17,
+      "rise72": 3.1392675686191076,
+      "chart_grade": "RED",
+      "pump_time": "2026-12-08T04:00:00+00:00",
+      "entry_time": "2026-12-08T06:00:00+00:00",
+      "exit_time": "2026-12-10T06:00:00+00:00",
+      "entry_notified": true,
+      "exit_notified": false,
+      "entry_price": 0.08919994068591736,
+      "btc_regime_at_entry": "stale",
+      "btc_bull_score_at_entry": -5
     }
   ]
 }
