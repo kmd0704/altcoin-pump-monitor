@@ -1,10 +1,10 @@
 {
   "alerted": {
-    "nervos-network": "2026-12-05T19:07:28.984903+00:00",
     "power-protocol": "2026-12-06T18:34:40.341194+00:00",
     "zetachain": "2026-12-08T10:09:58.104476+00:00",
     "openeden": "2026-12-08T22:14:44.662372+00:00",
-    "intuition": "2026-12-09T07:30:28.761030+00:00"
+    "intuition": "2026-12-09T07:30:28.761030+00:00",
+    "iotex": "2026-12-09T23:09:21.705910+00:00"
   },
   "scheduled": [
     {
@@ -51,7 +51,9 @@
       "exit_notified": false,
       "entry_price": 0.08689921919917581,
       "btc_regime_at_entry": "stale",
-      "btc_bull_score_at_entry": -5
+      "btc_bull_score_at_entry": -5,
+      "sl_close_notified": true,
+      "sl_close_price": 0.104204
     },
     {
       "coin_id": "intuition",
@@ -70,8 +72,34 @@
       "pump_time": "2026-12-09T07:00:00+00:00",
       "entry_time": "2026-12-09T09:00:00+00:00",
       "exit_time": "2026-12-11T09:00:00+00:00",
-      "entry_notified": false,
-      "exit_notified": false
+      "entry_notified": true,
+      "exit_notified": false,
+      "entry_price": 0.0764905809597006,
+      "btc_regime_at_entry": "stale",
+      "btc_bull_score_at_entry": -7
+    },
+    {
+      "coin_id": "iotex",
+      "symbol": "IOTX",
+      "name": "IoTeX",
+      "rank": 424,
+      "market_cap": 41456528,
+      "ch24_at_pump": 130.41796,
+      "ratio_30d": 1.5655882712366112,
+      "turnover": 0.27367522173190895,
+      "vol_z": 147.66880196755812,
+      "ch24_at_pump_start": 1.3559742791931297,
+      "pump_lag_h": 11.16,
+      "rise72": 1.8875237637483027,
+      "chart_grade": "RED",
+      "pump_time": "2026-12-09T12:00:00+00:00",
+      "entry_time": "2026-12-09T14:00:00+00:00",
+      "exit_time": "2026-12-11T14:00:00+00:00",
+      "entry_notified": true,
+      "exit_notified": false,
+      "entry_price": 0.004465343841266492,
+      "btc_regime_at_entry": "stale",
+      "btc_bull_score_at_entry": -7
     }
   ]
 }
