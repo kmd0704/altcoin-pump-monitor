@@ -8,31 +8,6 @@
   },
   "scheduled": [
     {
-      "coin_id": "power-protocol",
-      "symbol": "POWER",
-      "name": "Power Protocol",
-      "rank": 839,
-      "market_cap": 13976665,
-      "ch24_at_pump": 71.378,
-      "ratio_30d": 0.9000632663388538,
-      "turnover": 0.15440863000106755,
-      "vol_z": 4.210926631590102,
-      "ch24_at_pump_start": 0.6146950831874816,
-      "pump_lag_h": 0.18,
-      "rise72": 0.627798334946966,
-      "chart_grade": "GREEN",
-      "pump_time": "2026-12-05T23:00:00+00:00",
-      "entry_time": "2026-12-06T01:00:00+00:00",
-      "exit_time": "2026-12-08T01:00:00+00:00",
-      "entry_notified": true,
-      "exit_notified": true,
-      "entry_price": 0.07506178809537963,
-      "btc_regime_at_entry": "stale",
-      "btc_bull_score_at_entry": -7,
-      "sl_close_notified": true,
-      "sl_close_price": 0.159911
-    },
-    {
       "coin_id": "ava-ai",
       "symbol": "AVA",
       "name": "Ava AI",
@@ -99,7 +74,9 @@
       "exit_notified": false,
       "entry_price": 0.08583818742030605,
       "btc_regime_at_entry": "stale",
-      "btc_bull_score_at_entry": -5
+      "btc_bull_score_at_entry": -5,
+      "sl_close_notified": true,
+      "sl_close_price": 0.100059
     }
   ]
 }
