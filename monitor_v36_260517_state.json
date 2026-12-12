@@ -1,9 +1,9 @@
 {
   "alerted": {
-    "zetachain": "2026-12-08T07:37:41.356370+00:00",
     "openeden": "2026-12-08T20:18:31.768224+00:00",
     "iotex": "2026-12-09T20:41:31.346120+00:00",
-    "apro": "2026-12-11T20:44:58.249073+00:00"
+    "apro": "2026-12-11T20:44:58.249073+00:00",
+    "river": "2026-12-12T10:59:49.435101+00:00"
   },
   "scheduled": [
     {
@@ -51,6 +51,26 @@
       "entry_price": 0.1512765052662082,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -7
+    },
+    {
+      "coin_id": "river",
+      "symbol": "RIVER",
+      "name": "River",
+      "rank": 361,
+      "market_cap": 52419108,
+      "ch24_at_pump": 80.20292,
+      "ratio_30d": 1.669599762816131,
+      "turnover": 0.5442143939901456,
+      "vol_z": 1.4452594480355478,
+      "ch24_at_pump_start": 0.5427242383174364,
+      "pump_lag_h": 1.0,
+      "rise72": 1.1083875737396935,
+      "chart_grade": "YELLOW",
+      "pump_time": "2026-12-12T10:00:00+00:00",
+      "entry_time": "2026-12-12T12:00:00+00:00",
+      "exit_time": "2026-12-14T12:00:00+00:00",
+      "entry_notified": false,
+      "exit_notified": false
     }
   ]
 }
