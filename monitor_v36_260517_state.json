@@ -1,34 +1,10 @@
 {
   "alerted": {
-    "openeden": "2026-12-08T20:18:31.768224+00:00",
     "iotex": "2026-12-09T20:41:31.346120+00:00",
     "apro": "2026-12-11T20:44:58.249073+00:00",
     "river": "2026-12-12T10:59:49.435101+00:00"
   },
   "scheduled": [
-    {
-      "coin_id": "iotex",
-      "symbol": "IOTX",
-      "name": "IoTeX",
-      "rank": 416,
-      "market_cap": 42593667,
-      "ch24_at_pump": 134.5108,
-      "ratio_30d": 1.5254533724047852,
-      "turnover": 0.22685280407625127,
-      "vol_z": 115.15133108951794,
-      "ch24_at_pump_start": 1.3559742791931297,
-      "pump_lag_h": 8.69,
-      "rise72": 1.8875237637483027,
-      "chart_grade": "RED",
-      "pump_time": "2026-12-09T12:00:00+00:00",
-      "entry_time": "2026-12-09T14:00:00+00:00",
-      "exit_time": "2026-12-11T14:00:00+00:00",
-      "entry_notified": true,
-      "exit_notified": true,
-      "entry_price": 0.004457927147667189,
-      "btc_regime_at_entry": "stale",
-      "btc_bull_score_at_entry": -7
-    },
     {
       "coin_id": "apro",
       "symbol": "AT",
@@ -69,8 +45,11 @@
       "pump_time": "2026-12-12T10:00:00+00:00",
       "entry_time": "2026-12-12T12:00:00+00:00",
       "exit_time": "2026-12-14T12:00:00+00:00",
-      "entry_notified": false,
-      "exit_notified": false
+      "entry_notified": true,
+      "exit_notified": false,
+      "entry_price": 1.0679600483865694,
+      "btc_regime_at_entry": "stale",
+      "btc_bull_score_at_entry": -7
     }
   ]
 }
