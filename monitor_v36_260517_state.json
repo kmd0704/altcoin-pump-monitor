@@ -6,29 +6,6 @@
   },
   "scheduled": [
     {
-      "coin_id": "apro",
-      "symbol": "AT",
-      "name": "Apro",
-      "rank": 388,
-      "market_cap": 47958672,
-      "ch24_at_pump": 261.27711,
-      "ratio_30d": 1.6691603771723595,
-      "turnover": 0.9190718255471395,
-      "vol_z": 18.963519316080003,
-      "ch24_at_pump_start": 0.8891345454528958,
-      "pump_lag_h": 13.75,
-      "rise72": 2.7693888800342266,
-      "chart_grade": "RED",
-      "pump_time": "2026-12-11T07:00:00+00:00",
-      "entry_time": "2026-12-11T09:00:00+00:00",
-      "exit_time": "2026-12-13T09:00:00+00:00",
-      "entry_notified": true,
-      "exit_notified": true,
-      "entry_price": 0.1512765052662082,
-      "btc_regime_at_entry": "stale",
-      "btc_bull_score_at_entry": -7
-    },
-    {
       "coin_id": "river",
       "symbol": "RIVER",
       "name": "River",
@@ -46,7 +23,7 @@
       "entry_time": "2026-12-12T12:00:00+00:00",
       "exit_time": "2026-12-14T12:00:00+00:00",
       "entry_notified": true,
-      "exit_notified": false,
+      "exit_notified": true,
       "entry_price": 1.0679600483865694,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -7
