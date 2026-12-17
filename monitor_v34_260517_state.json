@@ -26,7 +26,9 @@
       "exit_notified": false,
       "entry_price": 0.2849778287334672,
       "btc_regime_at_entry": "stale",
-      "btc_bull_score_at_entry": -5
+      "btc_bull_score_at_entry": -5,
+      "sl_close_notified": true,
+      "sl_close_price": 0.349227
     },
     {
       "coin_id": "yei-finance",
