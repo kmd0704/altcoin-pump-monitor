@@ -48,7 +48,7 @@
       "entry_time": "2026-12-16T15:00:00+00:00",
       "exit_time": "2026-12-18T15:00:00+00:00",
       "entry_notified": true,
-      "exit_notified": false,
+      "exit_notified": true,
       "entry_price": 0.06409321978403773,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -5
