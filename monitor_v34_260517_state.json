@@ -1,32 +1,7 @@
 {
   "alerted": {
-    "frax-share": "2026-12-16T04:10:19.673852+00:00",
     "yei-finance": "2026-12-16T15:50:27.036642+00:00",
     "notcoin": "2026-12-17T03:04:01.343282+00:00"
   },
-  "scheduled": [
-    {
-      "coin_id": "notcoin",
-      "symbol": "NOT",
-      "name": "Notcoin",
-      "rank": 407,
-      "market_cap": 42657290,
-      "ch24_at_pump": 92.03976,
-      "ratio_30d": 1.4185979859094362,
-      "turnover": 0.13864352758721232,
-      "vol_z": 4.904097583513604,
-      "ch24_at_pump_start": 0.921828298310043,
-      "pump_lag_h": 0.07,
-      "rise72": 0.9888458539809801,
-      "chart_grade": "GREEN",
-      "pump_time": "2026-12-17T03:00:00+00:00",
-      "entry_time": "2026-12-17T05:00:00+00:00",
-      "exit_time": "2026-12-19T05:00:00+00:00",
-      "entry_notified": true,
-      "exit_notified": true,
-      "entry_price": 0.0003377204418697844,
-      "btc_regime_at_entry": "stale",
-      "btc_bull_score_at_entry": -7
-    }
-  ]
+  "scheduled": []
 }
