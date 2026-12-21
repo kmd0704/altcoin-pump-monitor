@@ -1,4 +1,30 @@
 {
-  "alerted": {},
-  "scheduled": []
+  "alerted": {
+    "home": "2026-12-21T18:52:00.645288+00:00"
+  },
+  "scheduled": [
+    {
+      "coin_id": "home",
+      "symbol": "HOME",
+      "name": "HOME",
+      "rank": 522,
+      "market_cap": 29214387,
+      "ch24_at_pump": 115.77438,
+      "ratio_30d": 1.7039076597454117,
+      "turnover": 0.7368398057141321,
+      "vol_z": 32.24416283339785,
+      "ch24_at_pump_start": 0.6524722689934961,
+      "pump_lag_h": 7.87,
+      "rise72": 1.5722675589972215,
+      "chart_grade": "RED",
+      "pump_time": "2026-12-21T11:00:00+00:00",
+      "entry_time": "2026-12-21T13:00:00+00:00",
+      "exit_time": "2026-12-23T13:00:00+00:00",
+      "entry_notified": true,
+      "exit_notified": false,
+      "entry_price": 0.006717277060965077,
+      "btc_regime_at_entry": "bear",
+      "btc_bull_score_at_entry": -7
+    }
+  ]
 }
