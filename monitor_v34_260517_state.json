@@ -1,7 +1,8 @@
 {
   "alerted": {
     "home": "2026-12-21T16:41:21.258161+00:00",
-    "lobster-2": "2026-12-23T01:05:57.618688+00:00"
+    "lobster-2": "2026-12-23T01:05:57.618688+00:00",
+    "dia-data": "2026-12-23T08:26:12.359698+00:00"
   },
   "scheduled": [
     {
@@ -47,6 +48,29 @@
       "entry_notified": true,
       "exit_notified": false,
       "entry_price": 0.015076819793329217,
+      "btc_regime_at_entry": "stale",
+      "btc_bull_score_at_entry": -7
+    },
+    {
+      "coin_id": "dia-data",
+      "symbol": "DIA",
+      "name": "DIA",
+      "rank": 498,
+      "market_cap": 30971736,
+      "ch24_at_pump": 160.07811,
+      "ratio_30d": 2.201362802420256,
+      "turnover": 0.07641701157854904,
+      "vol_z": 3.3642261448988244,
+      "ch24_at_pump_start": 1.854171617856942,
+      "pump_lag_h": 1.44,
+      "rise72": 1.9190956523865297,
+      "chart_grade": "RED",
+      "pump_time": "2026-12-23T07:00:00+00:00",
+      "entry_time": "2026-12-23T09:00:00+00:00",
+      "exit_time": "2026-12-25T09:00:00+00:00",
+      "entry_notified": true,
+      "exit_notified": false,
+      "entry_price": 0.25740734604673565,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -7
     }
