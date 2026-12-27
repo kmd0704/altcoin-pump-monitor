@@ -1,6 +1,31 @@
 {
   "alerted": {
-    "dia-data": "2026-12-23T17:12:00.019033+00:00"
+    "dia-data": "2026-12-23T17:12:00.019033+00:00",
+    "magma-finance": "2026-12-27T08:42:27.626364+00:00"
   },
-  "scheduled": []
+  "scheduled": [
+    {
+      "coin_id": "magma-finance",
+      "symbol": "MAGMA",
+      "name": "Magma Finance",
+      "rank": 290,
+      "market_cap": 71997823,
+      "ch24_at_pump": 76.85276,
+      "ratio_30d": 1.6604873242550495,
+      "turnover": 0.10498396414012327,
+      "vol_z": 1.2273864005847204,
+      "ch24_at_pump_start": 0.6660096105910822,
+      "pump_lag_h": 2.71,
+      "rise72": 0.8930916937799638,
+      "chart_grade": "YELLOW",
+      "pump_time": "2026-12-27T06:00:00+00:00",
+      "entry_time": "2026-12-27T08:00:00+00:00",
+      "exit_time": "2026-12-29T08:00:00+00:00",
+      "entry_notified": true,
+      "exit_notified": false,
+      "entry_price": 0.37658631764162215,
+      "btc_regime_at_entry": "bear",
+      "btc_bull_score_at_entry": -6
+    }
+  ]
 }
