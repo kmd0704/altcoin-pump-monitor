@@ -25,7 +25,9 @@
       "exit_notified": false,
       "entry_price": 0.37658631764162215,
       "btc_regime_at_entry": "bear",
-      "btc_bull_score_at_entry": -6
+      "btc_bull_score_at_entry": -6,
+      "sl_close_notified": true,
+      "sl_close_price": 0.459903
     }
   ]
 }
