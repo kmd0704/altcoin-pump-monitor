@@ -1,6 +1,7 @@
 {
   "alerted": {
-    "magma-finance": "2026-12-27T08:42:27.626364+00:00"
+    "magma-finance": "2026-12-27T08:42:27.626364+00:00",
+    "yei-finance": "2026-12-29T10:46:36.817063+00:00"
   },
   "scheduled": [
     {
@@ -21,12 +22,32 @@
       "entry_time": "2026-12-27T08:00:00+00:00",
       "exit_time": "2026-12-29T08:00:00+00:00",
       "entry_notified": true,
-      "exit_notified": false,
+      "exit_notified": true,
       "entry_price": 0.37658631764162215,
       "btc_regime_at_entry": "bear",
       "btc_bull_score_at_entry": -6,
       "sl_close_notified": true,
       "sl_close_price": 0.459903
+    },
+    {
+      "coin_id": "yei-finance",
+      "symbol": "CLO",
+      "name": "Clovis Network",
+      "rank": 514,
+      "market_cap": 30507843,
+      "ch24_at_pump": 81.26572,
+      "ratio_30d": 2.5045745091090623,
+      "turnover": 0.15679472360617344,
+      "vol_z": 0.11616489436876618,
+      "ch24_at_pump_start": 0.626947909487447,
+      "pump_lag_h": 0.78,
+      "rise72": 0.8478447434000995,
+      "chart_grade": "GREEN",
+      "pump_time": "2026-12-29T10:00:00+00:00",
+      "entry_time": "2026-12-29T12:00:00+00:00",
+      "exit_time": "2026-12-31T12:00:00+00:00",
+      "entry_notified": false,
+      "exit_notified": false
     }
   ]
 }
