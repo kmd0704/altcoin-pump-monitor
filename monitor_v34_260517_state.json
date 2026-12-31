@@ -1,6 +1,5 @@
 {
   "alerted": {
-    "magma-finance": "2026-12-27T11:37:46.029083+00:00",
     "yei-finance": "2026-12-29T12:04:19.680410+00:00",
     "banana-gun": "2026-12-30T09:02:59.609803+00:00",
     "redstone-oracles": "2026-12-30T16:55:53.280407+00:00"
@@ -24,7 +23,7 @@
       "entry_time": "2026-12-29T12:00:00+00:00",
       "exit_time": "2026-12-31T12:00:00+00:00",
       "entry_notified": true,
-      "exit_notified": false,
+      "exit_notified": true,
       "entry_price": 0.07629387517439665,
       "btc_regime_at_entry": "stale",
       "btc_bull_score_at_entry": -6
