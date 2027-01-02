@@ -1,31 +1,6 @@
 {
   "alerted": {
-    "yei-finance": "2026-12-29T10:46:36.817063+00:00",
     "banana-gun": "2026-12-30T07:50:19.673729+00:00"
   },
-  "scheduled": [
-    {
-      "coin_id": "banana-gun",
-      "symbol": "BANANA",
-      "name": "Banana Gun",
-      "rank": 583,
-      "market_cap": 26296562,
-      "ch24_at_pump": 99.8328,
-      "ratio_30d": 2.3884218537342905,
-      "turnover": 1.102595802465564,
-      "vol_z": 60.61735935027158,
-      "ch24_at_pump_start": 0.50074211357256,
-      "pump_lag_h": 3.84,
-      "rise72": 1.6902256166264604,
-      "chart_grade": "RED",
-      "pump_time": "2026-12-30T04:00:00+00:00",
-      "entry_time": "2026-12-30T06:00:00+00:00",
-      "exit_time": "2027-01-01T06:00:00+00:00",
-      "entry_notified": true,
-      "exit_notified": true,
-      "entry_price": 5.803704517702902,
-      "btc_regime_at_entry": "stale",
-      "btc_bull_score_at_entry": -6
-    }
-  ]
+  "scheduled": []
 }
