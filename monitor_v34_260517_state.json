@@ -1,55 +1,7 @@
 {
   "alerted": {
-    "yei-finance": "2026-12-29T12:04:19.680410+00:00",
     "banana-gun": "2026-12-30T09:02:59.609803+00:00",
     "redstone-oracles": "2026-12-30T16:55:53.280407+00:00"
   },
-  "scheduled": [
-    {
-      "coin_id": "banana-gun",
-      "symbol": "BANANA",
-      "name": "Banana Gun",
-      "rank": 616,
-      "market_cap": 24624199,
-      "ch24_at_pump": 85.51356,
-      "ratio_30d": 2.2442101477032006,
-      "turnover": 1.1859517834761997,
-      "vol_z": 64.2979902831151,
-      "ch24_at_pump_start": 0.50074211357256,
-      "pump_lag_h": 5.05,
-      "rise72": 1.6902256166264604,
-      "chart_grade": "RED",
-      "pump_time": "2026-12-30T04:00:00+00:00",
-      "entry_time": "2026-12-30T06:00:00+00:00",
-      "exit_time": "2027-01-01T06:00:00+00:00",
-      "entry_notified": true,
-      "exit_notified": true,
-      "entry_price": 5.421491913920325,
-      "btc_regime_at_entry": "stale",
-      "btc_bull_score_at_entry": -6
-    },
-    {
-      "coin_id": "redstone-oracles",
-      "symbol": "RED",
-      "name": "RedStone",
-      "rank": 261,
-      "market_cap": 82241743,
-      "ch24_at_pump": 72.95594,
-      "ratio_30d": 1.356329396172443,
-      "turnover": 0.14650992957713424,
-      "vol_z": 12.145738438589524,
-      "ch24_at_pump_start": 0.8148466253812925,
-      "pump_lag_h": 6.93,
-      "rise72": 1.0308488615221907,
-      "chart_grade": "YELLOW",
-      "pump_time": "2026-12-30T10:00:00+00:00",
-      "entry_time": "2026-12-30T12:00:00+00:00",
-      "exit_time": "2027-01-01T12:00:00+00:00",
-      "entry_notified": true,
-      "exit_notified": true,
-      "entry_price": 0.1316438205981616,
-      "btc_regime_at_entry": "stale",
-      "btc_bull_score_at_entry": -6
-    }
-  ]
+  "scheduled": []
 }
